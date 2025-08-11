@@ -1,0 +1,292 @@
+/* Navbar.css */
+
+.top-navbar {
+  /* background: linear-gradient(130deg, rgba(51, 105, 30, 0.35), rgba(51, 105, 30, 0.55)), url('../images/f2d-bg.png'); */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #352e0d; /* deep earthy text */
+  font-size: 0.9rem;
+
+  border-bottom: 1px solid #eee;
+  padding: 1rem 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.logo {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #28a745;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.logo-icon {
+  font-size: 1.5rem;
+}
+
+.search-bar {
+  display: flex;
+  flex: 1;
+  max-width: 500px;
+}
+
+.search-bar input {
+  border-radius: 20px 0 0 20px;
+  border-right: none;
+  width: 100%;
+  padding: 0.5rem 1rem;
+}
+
+.search-bar button {
+  border-radius: 0 20px 20px 0;
+  padding: 0.5rem 1rem;
+}
+
+.contact-info {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.text-muted{cursor: pointer;}
+
+.icon-circle {
+  width: 36px;
+  height: 36px;
+  background: #f8f8f8;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contact-info {
+  margin-top: 8px; /* Reduce gap between searchbar and contact */
+}
+
+.title-section {
+  margin-bottom: 8px; /* Reduce gap between title and searchbar */
+}
+
+.nav-flex .main-navbar .hamburger-icon {
+  display: none !important;
+}
+
+/* Medium screens - tablet */
+@media (max-width: 992px) {
+  .top-navbar {
+    padding-top: 0.3rem !important;
+    padding-bottom: 0.3rem !important;
+    gap: 0.5rem; /* reduce space between child items */
+  }
+
+  .logo-img {
+    height: 60px !important; /* was 80px – reduce for tighter layout */
+  }
+
+  .search-bar input {
+    height: 35px !important; /* shorter input field */
+    padding: 4px 8px;
+    font-size: 0.9rem;
+  }
+
+  .search-bar button {
+    height: 35px !important;
+    padding: 4px 10px;
+  }
+
+  .contact-info {
+    gap: 1rem; /* reduce gap between phone and email sections */
+    font-size: 0.9rem;
+  }
+
+  .icon-circle {
+    width: 30px;
+    height: 30px;
+    background-color: #f1f1f1;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+  }
+
+  /* .top-navbar {
+    flex-direction: column;
+    align-items: stretch;
+  } */
+
+  .search-bar {
+    width: 100%;
+    max-width: none;
+  }
+
+  .contact-info {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+/* Small screens - mobile */
+@media (max-width: 576px) {
+  .top-navbar {
+    padding: 1rem;
+  }
+  .d-flex.flex-column > * {
+    margin-bottom: 2px !important; /* or 0px */
+  }
+  .logo {
+    font-size: 1.2rem !important;
+    justify-content: center;
+  }
+
+ 
+  .logo-img {
+    height: 45px !important;
+  }
+
+  .search-bar {
+    flex-direction: row;
+  }
+
+  .search-bar input {
+    font-size: 14px;
+  }
+
+  .search-bar button {
+    padding: 0 0.75rem;
+  }
+
+  .contact-info {
+    flex-direction: row;
+    gap: 1rem !important;
+    padding: 2px !important;
+  }
+
+  .contact-info .text-muted {
+    font-size: 12px !important;
+  }
+
+  .icon-circle {
+    width: 22px !important;
+    height: 22px !important;
+  }
+}
+
+
+@media (min-width: 220px) and (max-width: 374px) {
+  .contact-info .text-muted {
+  font-size: 11px !important;
+}
+ .logo{
+    font-size: 18px !important;
+  }
+.hamburger-icon{
+  font-size: 12px !important;
+}
+ .icon-circle {
+   font-size: 0.8rem;
+  }
+}
+
+@media (min-width: 220px) and (max-width: 362px) {
+  .icon-circle{
+    height: 10px !important;
+    width: 10px !important;
+  }
+  .text-muted{
+    font-size: 12px !important;
+  }
+  .hamburger-icon{
+  font-size: 16px !important;
+}
+}
+
+@media (min-width: 375px) and (max-width: 386px) {
+  /* .icon-circle{
+    height: 15px !important;
+    width: 15px !important;
+  } */
+  .text-muted{
+    font-size: 12px !important;
+  }
+  .hamburger-icon{
+  font-size: 17px !important;
+}
+}
+
+@media (min-width: 220px) and (max-width: 767px) {
+  .top-navbar {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 0.5rem;
+  }
+
+  .search-bar {
+    width: 100%;
+    /* margin-top: 0.5rem; */
+  }
+
+  .search-bar input {
+    width: 90%;
+  }
+
+  .search-bar button {
+    width: 40px;
+  }
+
+  .contact-info {
+    display: flex;
+    align-items: center; /* vertical alignment */
+    gap: 0.15rem; /* space between items */
+  }
+
+  .icon-circle {
+    width: 32px;
+    height: 32px;
+    background: #f8f8f8;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .nav-flex .main-navbar .hamburger-icon {
+    display: flex !important;
+    justify-content: flex-start;
+  }
+  .navbar-wrapper,
+  .main-navbar {
+    padding: 0;
+  }
+
+  
+  /* .contact-info .col {
+    flex: 0 0 1.33% !important; 
+  } */
+
+  /* .icon-circle {
+    margin-right: 4px;
+  }
+  .contact-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem; 
+}
+
+.icon-circle {
+  width: 32px;
+  height: 32px;
+  background: #f8f8f8;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+} */
+}

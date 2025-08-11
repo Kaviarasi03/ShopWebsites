@@ -1,0 +1,114 @@
+.App {
+  text-align: center;
+}
+
+*{
+  /* background-image: url('./Components/images/f2d-bg.png '); */
+}
+
+html {
+  scroll-behavior: smooth;
+}
+.sticky-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: white; 
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* optional */
+}
+
+/* Default for mobile (smallest screens) */
+/* 📱 Mobile: 0–683px */
+/* 📱 Extra Small Mobile: 0–479px */
+@media (max-width: 479px) {
+  #contact,
+  #products {
+    scroll-margin-top: 135px !important;
+  }
+}
+
+/* 📱 Small Mobile: 480–575px */
+@media (min-width: 480px) and (max-width: 683px) {
+  #contact,
+  #products {
+    scroll-margin-top: 140px !important;
+  }
+}
+
+/* 📱 Large Mobile: 576–683px */
+/* @media (max-width: 576px) {
+  #contact,
+  #products {
+    scroll-margin-top: 140px;
+  }
+}
+
+@media (min-width: 577px) and (max-width: 683px) {
+  #contact,
+  #products {
+    scroll-margin-top: 180px !important;
+  }
+} */
+
+/* 📲 Small Tablets: 684–767px */
+@media (min-width: 684px) and (max-width: 767px) {
+  #contact,
+  #products {
+    scroll-margin-top: 150px;
+  }
+}
+
+/* 💻 Tablets: 768–899px */
+@media (min-width: 768px) and (max-width: 992px) {
+  #contact,
+  #products {
+    scroll-margin-top: 150px !important;
+  }
+}
+
+/* 💻 Small Laptops: 900–1024px */
+/* @media (min-width: 900px) and (max-width: 950px) {
+  #contact,
+  #products {
+    scroll-margin-top: 150px;
+  }
+}
+
+@media (min-width: 951px) and (max-width: 992px) {
+  #contact,
+  #products {
+    scroll-margin-top: 150px;
+  }
+} */
+
+@media (min-width: 993px) and (max-width: 1405px) {
+  #contact,
+  #products {
+    scroll-margin-top: 110px;
+  }
+}
+
+
+/* 🖥️ Medium Screens: 1025–1199px */
+/* @media (min-width: 1025px) and (max-width: 1199px) {
+  #contact,
+  #products {
+    scroll-margin-top: 110px;
+  }
+} */
+
+/* 🖥️ Large Screens: 1200–1405px */
+/* @media (min-width: 1200px) and (max-width: 1405px) {
+  #contact,
+  #products {
+    scroll-margin-top: 110px;
+  }
+} */
+
+/* 🖥️ Extra Large Screens: 1406px and above */
+@media (min-width: 1406px) {
+  #contact,
+  #products {
+    scroll-margin-top: 110px;
+  }
+}

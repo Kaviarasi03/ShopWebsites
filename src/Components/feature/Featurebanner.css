@@ -1,0 +1,48 @@
+.features-banner {
+  background-color: #f7f7f7;
+  padding: 2rem 1rem;
+  border-radius: 12px;
+  /* margin: 2rem auto; */
+  /* max-width: 1200px; */
+}
+
+.features-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.feature-item {
+  text-align: center;
+  flex: 1 1 200px;
+  min-width: 150px;
+}
+
+.feature-icon {
+  font-size: 2rem;
+  color: #1a2e4c;
+  margin-bottom: 0.75rem;
+}
+
+.feature-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0;
+  color: #1a2e4c;
+}
+
+.feature-description {
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 0.25rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .features-container {
+    justify-content: center;
+    gap: 1.5rem;
+  }
+}

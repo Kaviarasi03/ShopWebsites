@@ -1,0 +1,26 @@
+.parallax-section {
+  width: 100%;
+  overflow: hidden;
+}
+
+.content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* padding: 1rem; */
+}
+
+.responsive-img {
+  width: 100%;
+  /* max-width: 1200px; */
+  height: auto;
+  object-fit: cover;
+  /* border-radius: 10px; */
+}
+
+/* Optional: media query for small screens */
+@media (max-width: 768px) {
+  .responsive-img {
+    max-height: 40vh;
+  }
+}
