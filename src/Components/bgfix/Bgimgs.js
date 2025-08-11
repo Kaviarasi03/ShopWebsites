@@ -8,7 +8,7 @@ const Bgimgs = () => {
       <div className="feature-text">
         <h2>A place where nature meets nourishment. Explore pure, handcrafted products grown with love and harvested with care.</h2>
 
- <h6>“Let food be thy medicine and medicine be thy food.” – Hippocrates</h6>
+ <h6>“Let food be thy medicine and medicine be thy food.”<br/> - Hippocrates</h6>
    
       </div>
       {/* <div className="feature-image">

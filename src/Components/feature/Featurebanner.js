@@ -6,7 +6,7 @@ const features = [
   {
     icon: <FaTruck />,
     title: "Free Delivery",
-    description: "On orders above ₹398",
+    description: "Enjoy Free Delivery On Eligible Orders",
   },
   {
     icon: <FaLeaf />,

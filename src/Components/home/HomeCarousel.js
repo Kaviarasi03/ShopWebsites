@@ -38,7 +38,7 @@ const HomeCarousel = () => {
           <div className="carousel-inner">
             <div className="carousel-item active">
               <img
-                src={slider1}
+                src={slider2}
                 className="d-block w-100 img-fluid"
                 alt="Slide 1"
               />
@@ -52,7 +52,7 @@ const HomeCarousel = () => {
             </div>
             <div className="carousel-item">
               <img
-                src={slider2}
+                src={slider1}
                 className="d-block w-100 img-fluid"
                 alt="Slide 2"
               />

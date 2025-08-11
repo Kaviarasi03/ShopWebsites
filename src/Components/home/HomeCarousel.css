@@ -101,13 +101,17 @@
 }
 
 /* Phones */
+/* Phones */
 @media (max-width: 576px) {
   .carousel-container {
-    height: 80vh;
+    height: 75vh;
   }
 
   .carousel-inner img {
-    height: 80vh;
+    height: 75vh;
+    object-fit:cover;   
+           /* keep image filling area */
+    object-position: center; /* shift image focus to the left */
   }
 
   .carousel-caption {

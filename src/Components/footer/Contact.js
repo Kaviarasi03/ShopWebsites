@@ -8,7 +8,7 @@ const Contact = () => {
         <div className="row align-items-center">
           {/* Contact Info */}
           <div className="col-md-6 mb-4">
-            <h2 className="mb-3 fw-bold text-success">Let’s Connect</h2>
+            <h2 className="mb-3 fw-bold text-success">Let's Connect</h2>
             <p className="mb-4 text-muted">
               Got questions about our fresh picks or delivery? We're just a
               message away.
